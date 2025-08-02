@@ -1,0 +1,1306 @@
+{
+    "nltk_entities": {
+        "KEYS OF": "ORGANIZATION",
+        "THE": "ORGANIZATION",
+        "Letterglas": "ORGANIZATION",
+        "Nick": "ORGANIZATION",
+        "Clonmoragh": "GPE",
+        "April": "GPE",
+        "Time": "GPE",
+        "Nature": "ORGANIZATION",
+        "Eileen Fitzmaurice": "PERSON",
+        "Glendoula": "GPE",
+        "Slieve Ardgreine": "PERSON",
+        "Eileen": "PERSON",
+        "Drumlough Castle": "ORGANIZATION",
+        "Home": "FACILITY",
+        "Timothy Gabbett": "PERSON",
+        "Timothy": "PERSON",
+        "Miss Eileen": "PERSON",
+        "Sir Gerald": "PERSON",
+        "Jack": "PERSON",
+        "Mick": "PERSON",
+        "Drumlough": "GPE",
+        "Clintock": "PERSON",
+        "Canon Roche—who": "PERSON",
+        "Glendoula House": "FACILITY",
+        "Full": "PERSON",
+        "Miss Eily": "PERSON",
+        "Ah": "GPE",
+        "Master Jack": "PERSON",
+        "Sir John": "PERSON",
+        "Ay": "GPE",
+        "Norah Kinsella": "PERSON",
+        "Norah—a": "GPE",
+        "Doesn": "PERSON",
+        "Norah": "PERSON",
+        "Troth": "GPE",
+        "Whativer": "PERSON",
+        "Churchyard Prattler": "ORGANIZATION",
+        "Glittering Hoard": "ORGANIZATION",
+        "Coffer": "ORGANIZATION",
+        "Stone": "GPE",
+        "Prince": "ORGANIZATION",
+        "Nobody": "GPE",
+        "Sultaness": "ORGANIZATION",
+        "Silver": "GPE",
+        "Dan Donnelly": "PERSON",
+        "Christy Shanahan": "PERSON",
+        "Murtagh Reilly": "PERSON",
+        "Lord": "ORGANIZATION",
+        "Paradise": "ORGANIZATION",
+        "Geraldine": "PERSON",
+        "Aunt Geraldine": "ORGANIZATION",
+        "Pierce Wilmot": "PERSON",
+        "Breakfast": "GPE",
+        "Pierce": "PERSON",
+        "Murtagh": "PERSON",
+        "Wouldn": "PERSON",
+        "Less": "GPE",
+        "Master Pierce": "PERSON",
+        "Och": "PERSON",
+        "Andy Goligher": "PERSON",
+        "Kerry": "PERSON",
+        "Master Pierce Timothy": "PERSON",
+        "Larry M": "PERSON",
+        "Pather Doran": "PERSON",
+        "Pather": "PERSON",
+        "Family": "ORGANIZATION",
+        "Widow Shanahan": "PERSON",
+        "Tom Roe": "PERSON",
+        "Miss Eileen Fitzmaurice": "PERSON",
+        "House": "ORGANIZATION",
+        "Lady": "PERSON",
+        "Fitzmaurice": "ORGANIZATION",
+        "Slieverossan": "PERSON",
+        "Felix": "PERSON",
+        "Clonmorragh": "GPE",
+        "Kilfintragh": "ORGANIZATION",
+        "Serious": "GPE",
+        "Savoury": "GPE",
+        "Yorkshire": "ORGANIZATION",
+        "Sundays": "GPE",
+        "Quality": "ORGANIZATION",
+        "Lord Chancellor": "ORGANIZATION",
+        "Denis Madden": "PERSON",
+        "Widow Flynn": "PERSON",
+        "March": "PERSON",
+        "Larry": "PERSON",
+        "Fate": "ORGANIZATION",
+        "Lady Fitzmaurice": "PERSON",
+        "Ould Fellow": "ORGANIZATION",
+        "Suppose": "GPE",
+        "Dublin": "GPE",
+        "Denismore": "GPE",
+        "Tennyson": "PERSON",
+        "Widow Barry": "ORGANIZATION",
+        "Failure": "GPE",
+        "England": "GPE",
+        "Don": "PERSON",
+        "Hughey Brian": "PERSON",
+        "Donnellys": "ORGANIZATION",
+        "Her": "PERSON",
+        "Aunt Gerald": "PERSON",
+        "Prospero": "GPE",
+        "Barney Foyle": "PERSON",
+        "Foyles": "ORGANIZATION",
+        "Barnards": "ORGANIZATION",
+        "Round": "GPE",
+        "Christy Martin": "PERSON",
+        "Christy": "PERSON",
+        "Willy": "GPE",
+        "Reilly": "PERSON",
+        "John O": "PERSON",
+        "Farlane": "PERSON",
+        "Mrs Dunlop": "PERSON",
+        "Gabbett": "PERSON",
+        "Wantin": "PERSON",
+        "Anybody": "GPE",
+        "Vast": "PERSON",
+        "Farther": "GPE",
+        "Slieve Cryan": "PERSON",
+        "Hidden": "GPE",
+        "Paddy Murray": "PERSON",
+        "Paddy": "PERSON",
+        "Father O": "PERSON",
+        "Denroche": "ORGANIZATION",
+        "Maddens": "GPE",
+        "Joe Hanlon": "PERSON",
+        "Dan Heron": "PERSON",
+        "Dan": "PERSON",
+        "God": "PERSON",
+        "Jim": "PERSON",
+        "Docther": "ORGANIZATION",
+        "Crazy": "PERSON",
+        "Norah O": "PERSON",
+        "Kinsella": "PERSON",
+        "Heaven": "GPE",
+        "Con Furlong": "ORGANIZATION",
+        "Smith": "PERSON"
+    },
+    "huggingface_entities": {
+        "Letter g las": "LOC",
+        "Gothic": "MISC",
+        "Nick of Time": "LOC",
+        "C lon mor agh Nick": "LOC",
+        "Nature": "PER",
+        "Titanic": "MISC",
+        "Eileen Fi tz ma uri ce Big House Glen do ula": "PER",
+        "S lie ve A rd g re ine": "LOC",
+        "Eileen Glen do ula Letter g las Drum lough Castle At Home Eileen Timothy G ab bet t": "PER",
+        "Timothy Eileen": "PER",
+        "Eileen Gerald Jack Mick Gerald": "PER",
+        "Drum lough Glen do ula": "PER",
+        "Glen do ula": "LOC",
+        "Timothy": "PER",
+        "Quality M ‘ Clint ock Roche — Glen do ula House Timothy": "PER",
+        "Eileen": "PER",
+        "Jews": "MISC",
+        "E ily": "PER",
+        "E ily E ily Eileen": "PER",
+        "Master Jack Sir John": "PER",
+        "Hi": "PER",
+        "Nora h Ki nse lla": "PER",
+        "Nora h Miss Eileen": "PER",
+        "Nora h": "PER",
+        "E ily Nora h": "PER",
+        "Nora h Eileen": "PER",
+        "So rra": "PER",
+        "T Nora h": "PER",
+        "Nora h Nora h": "PER",
+        "S lie ve A rd g re ine Eileen": "LOC",
+        "The Church Pratt ler": "MISC",
+        "G Ho ard Co of Stone": "MISC",
+        "Prince": "PER",
+        "Dan Donnell y Christy Shan ahan Mu rta gh Reilly E ily The Lord": "PER",
+        "Mu rta gh": "PER",
+        "Nora h Ki nse lla Eileen Nora h": "PER",
+        "E ily Timothy Eileen": "PER",
+        "G lit tering Ho ard Timothy": "MISC",
+        "Eileen Fi tz ma uri ce": "PER",
+        "Paradise": "LOC",
+        "Gerald ine": "PER",
+        "Aunt Gerald ine Nora h Ki nse lla Timothy Glen do ula Eileen": "PER",
+        "Pierce W il mot Glen do ula House": "PER",
+        "Pierce": "PER",
+        "Bright Eyes": "PER",
+        "Pierce Eileen": "PER",
+        "Eileen Pierce S lie ve A rd g re ine": "PER",
+        "Mu rta gh C ru isk een Eileen": "PER",
+        "Dublin Eileen": "LOC",
+        "Eileen Eileen": "PER",
+        "Pierce Pierce": "PER",
+        "Bright Eyes Eileen": "PER",
+        "Timothy Pierce": "PER",
+        "Andy Go gh er Kerry Eileen Pierce Timothy": "PER",
+        "Master Pierce Larry M ‘ Far lane Path er Dora n Timothy Path er Path er Timothy Path er Timothy Drum lough Castle Path er Master Pierce Timothy": "PER",
+        "Eileen Pierce": "PER",
+        "Shan ahan States": "PER",
+        "Eileen Nora h": "PER",
+        "Eileen Pierce Eileen": "PER",
+        "Eileen Eileen Widow Shan ahan": "PER",
+        "Pierce Bright Eyes": "PER",
+        "Tom Roe Eileen Fi tz ma uri ce": "PER",
+        "Eileen Pierce Pierce": "PER",
+        "Gerald ine Eileen": "PER",
+        "Big House": "LOC",
+        "Lady Fi tz ma uri ce Timothy": "PER",
+        "Glen do ula S lie ver ossa n": "LOC",
+        "Felix O ’ Rio rda n C lon mor rag h Ki lf int rag h": "PER",
+        "Lord": "PER",
+        "S lie ver ossa n": "PER",
+        "Yorkshire": "MISC",
+        "Gerald ine Timothy": "PER",
+        "Eileen Ki lf int rag h": "PER",
+        "Mu": "PER",
+        "Eileen Timothy": "PER",
+        "God": "PER",
+        "Eileen Glen do ula Quality": "PER",
+        "Eileen Denis Mad den Widow Flynn": "PER",
+        "Larry M ‘ Far lane": "PER",
+        "Eileen Larry Eileen": "PER",
+        "House": "LOC",
+        "Larry Eileen": "PER",
+        "Eileen Fate": "PER",
+        "Larry Big House": "PER",
+        "March Eileen": "MISC",
+        "Glen do ula Pierce W il mot": "PER",
+        "Pierce Letter g las Nick of Time": "PER",
+        "Fi tz ma uri ce Timothy O Fellow Master Pierce": "PER",
+        "Dublin": "LOC",
+        "G re cian": "MISC",
+        "Pierce Gerald ine": "PER",
+        "Eileen Gerald ine": "PER",
+        "Denis more Alfred Ten ny son": "LOC",
+        "Christy Shan ahan": "PER",
+        "Barry Widow Shan ahan rat Eileen Barry": "PER",
+        "Kat ty": "PER",
+        "Pierce Barry God": "PER",
+        "S lie ve A rd g re ine Pierce Eileen": "LOC",
+        "Dublin Mu rta gh Reilly": "LOC",
+        "England": "LOC",
+        "G lit tering Ho ard": "MISC",
+        "Hugh ey Brian Donnell": "PER",
+        "Gerald": "PER",
+        "Gerald ine Pro sper o Eileen": "PER",
+        "Eileen Fi tz ma uri ce Sir Gerald": "PER",
+        "Fi tz ma uri ce": "PER",
+        "Barney F oy le F oy les C lon mor agh Nick of Time": "PER",
+        "Pierce W il mot": "PER",
+        "Jo ve": "MISC",
+        "Barnard": "PER",
+        "Mu rta gh Reilly": "PER",
+        "Christy Martin": "PER",
+        "Reilly": "PER",
+        "Christy Christy Willy": "PER",
+        "Reilly John O ’ Ma hon y": "PER",
+        "Big House Glen do ula": "LOC",
+        "Letter g las Larry": "LOC",
+        "Du n lop G ab bet t Larry Timothy": "PER",
+        "Larry": "PER",
+        "Mu rth er Larry": "PER",
+        "G ab bet t": "PER",
+        "Larry Timothy Eileen": "PER",
+        "Larry Eileen S lie ve A rd g re ine": "PER",
+        "S lie ve Cry an": "LOC",
+        "Paddy Murray": "PER",
+        "Paddy": "PER",
+        "Polly": "PER",
+        "Larry M ‘ Far lane Pierce": "PER",
+        "Blake Father O Connor Den ro che Mad den Joe Han lon": "PER",
+        "Dan Hero n Dan": "PER",
+        "He Jim": "PER",
+        "Crazy Christy Pierce": "PER",
+        "Father O Connor God God Pierce": "PER",
+        "Nora h O ’ Neil Ki nse lla Doc ther Pierce": "PER",
+        "Mick": "PER",
+        "God Eileen Heaven": "PER",
+        "Nora h Con Fu rl ong Smith C lon mor agh": "PER"
+    },
+    "custom_entity_classification": {
+        "Failure": {
+            "first_sentence": "Failure is the social concept of not meeting a desirable or intended objective, and is usually viewed as the opposite of success.",
+            "category": "Failure"
+        },
+        "Paddy Murray": {
+            "first_sentence": "Patrick Murray may refer to:\n\nPatrick Murray (actor) (born 1956), English screen actor\nPatrick Murray (courtier), Scottish courtier active in religious struggles in the 1590s\nPatrick Murray (politician), 2010 and 2012 congressional candidate in Virginia\nPatrick Murray (sport shooter) (1945–2021), Australian sport shooter\nPatrick Murray (theologian) (1811–1882), Irish Roman Catholic theologian\nPatrick Desmond Fitzgerald Murray (1900–1967), English-born Australian zoologist\nPatrick Murray, 1st Earl of Tullibardine (died 1644), Scottish aristocrat\nPatrick Murray, 1st Lord Elibank (1632–1649), Scottish peer\nPatrick Murray, 5th Lord Elibank (1703–1778), author  and economist\nPato Banton (born Patrick Murray, born 1961), reggae singer and toaster\nPaddy Murray (journalist) (1953–2022), Irish journalist and writer\nPaddy Murray (footballer) (1874–1925), Scottish footballer\nPatrick Murray (American football) (born 1991), American football placekicker\nPatrick Murray of Ochtertyre (1771–1837), Scottish peer and politician\nMalcolm Patrick Murray (1905–1979), known as Pat or Patrick Murray, British civil servant.",
+            "category": "Patrick"
+        },
+        "S lie ve A rd g re ine Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Glendoula House": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Silver": {
+            "first_sentence": "Silver is a chemical element; it has symbol Ag (from Latin  argentum 'silver', derived from Proto-Indo-European *h₂erǵ 'shiny, white') and atomic number 47.",
+            "category": "Silver"
+        },
+        "House": {
+            "first_sentence": "A house is a single-unit residential building.",
+            "category": "house"
+        },
+        "Pierce Bright Eyes": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Christy Shan ahan": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Time": {
+            "first_sentence": "Time is the continuous progression of existence that occurs in an apparently irreversible succession from the past, through the present, and into the future.",
+            "category": "Time"
+        },
+        "Nora h Ki nse lla": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Big House Glen do ula": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen": {
+            "first_sentence": "Eileen ( eye-LEEN or  EYE-leen) is an Irish feminine given name anglicised from Eibhlín, an Irish form of the Norman French name Aveline, which is derived from the Germanic Avi, possibly meaning desire in combination with the diminutive suffix el and -in..",
+            "category": "Eileen"
+        },
+        "Fate": {
+            "first_sentence": "Destiny, sometimes also called fate (from Latin  fatum 'decree, prediction, destiny, fate'), is a predetermined course of events.",
+            "category": "Destiny"
+        },
+        "Master Jack Sir John": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Family": {
+            "first_sentence": "Family (from Latin: familia) is a group of people related either by consanguinity (by recognized birth) or affinity (by marriage or other relationship).",
+            "category": "Latin"
+        },
+        "Fi tz ma uri ce Timothy O Fellow Master Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Dublin": {
+            "first_sentence": "Dublin is the capital and largest city of Ireland.",
+            "category": "Dublin"
+        },
+        "Yorkshire": {
+            "first_sentence": "Yorkshire ( YORK-shər (Northern English, Scottish), -⁠sheer (Southern English)) is an area of Northern England which is a historic county.",
+            "category": "Yorkshire"
+        },
+        "E ily Nora h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Coffer": {
+            "first_sentence": "A coffer (or coffering) in  architecture is a series of sunken panels in the shape of a square, rectangle, or octagon in a ceiling, soffit or vault.",
+            "category": "coffer"
+        },
+        "March Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Lady": {
+            "first_sentence": "Lady is a term for a woman who behaves in a polite way.",
+            "category": "Lady"
+        },
+        "Joe Hanlon": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Her": {
+            "first_sentence": "Her is the objective and possessive form of the English-language feminine pronoun she.",
+            "category": "form"
+        },
+        "Gabbett": {
+            "first_sentence": "Gabbett is a surname.",
+            "category": "Gabbett"
+        },
+        "Bright Eyes": {
+            "first_sentence": "Bright Eyes may refer to:.",
+            "category": "Bright"
+        },
+        "Mick": {
+            "first_sentence": "Mick is a masculine given name or nickname, usually a hypocorism of Michael.\nBecause of its popularity in Ireland, it is often used in the English-speaking world as an ethnic slur for Irish people.",
+            "category": "Mick"
+        },
+        "Norah—a": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "G Ho ard Co of Stone": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Polly": {
+            "first_sentence": "Polly is a given name, most often feminine, which originated as a variant of Molly (a diminutive of Mary).",
+            "category": "Polly"
+        },
+        "Nora h Nora h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Tom Roe": {
+            "first_sentence": "Thomas Roe is an American retired ice hockey Center and Defenseman who was the NCAA Scoring Champion in 1962–63..",
+            "category": "Thomas"
+        },
+        "Pierce Letter g las Nick of Time": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Timothy Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Mu rta gh Reilly": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Gerald ine Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Pierce Gerald ine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Canon Roche—who": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "God Eileen Heaven": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "March": {
+            "first_sentence": "March is the third month of the year in both the Julian and Gregorian calendars.",
+            "category": "March"
+        },
+        "Prince": {
+            "first_sentence": "A prince is a male ruler (ranked below a king, grand prince, and grand duke) or a male member of a monarch's or former monarch's family.",
+            "category": "prince"
+        },
+        "Pierce Barry God": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Sultaness": {
+            "first_sentence": "Sultana or sultanah (; Arabic: سلطانة sulṭāna) is a female royal title, and the feminine form of the word sultan.",
+            "category": "Sultana"
+        },
+        "Willy": {
+            "first_sentence": "Willy or Willie is a masculine, male given name, often a diminutive form of William or Wilhelm, and occasionally a nickname.",
+            "category": "Willie"
+        },
+        "Lady Fi tz ma uri ce Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "S lie ver ossa n": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Crazy Christy Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Quality M ‘ Clint ock Roche — Glen do ula House Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Titanic": {
+            "first_sentence": "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 as a result of striking an iceberg on her maiden voyage from Southampton, England, to New York City, United States.",
+            "category": "RMS"
+        },
+        "Dan Donnelly": {
+            "first_sentence": "Dan Donnelly may refer to:\n\nDan Donnelly (boxer) (1788–1820), Irish-born heavyweight champion\nDan Donnelly (singer) (born 1974), Irish singer-songwriter\nDanny Donnelly (politician), Northern Irish politician.",
+            "category": "Dan"
+        },
+        "Clintock": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nick of Time": {
+            "first_sentence": "Nick of Time may refer to:.",
+            "category": "Nick"
+        },
+        "Dublin Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Gerald": {
+            "first_sentence": "Gerald is a masculine given name derived from the Germanic languages  prefix ger- (\"spear\") and suffix -wald (\"rule\").",
+            "category": "Gerald"
+        },
+        "E ily E ily Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Farlane": {
+            "first_sentence": "Farlane is an unincorporated place in Unorganized Kenora District in northwestern Ontario, Canada.\nIt lies on the Canadian National Railway transcontinental main line, between Brinka to the west and Jones to the east, and Farlane railway station is served by Via Rail transcontinental Canadian trains.\nLocated at Mile 113.4 of the Redditt Subdivision of the Canadian National, it was created just before World War I by the arrival of the National Transcontinental Railway, a predecessor of the Canadian National.",
+            "category": "Farlane"
+        },
+        "Lady Fitzmaurice": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Ould Fellow": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Nora h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Pierce W il mot": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Hughey Brian": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "John O": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Fi tz ma uri ce Big House Glen do ula": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Larry": {
+            "first_sentence": "Larry is a masculine given name in English, derived from Lawrence or Laurence.",
+            "category": "Larry"
+        },
+        "Jo ve": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Vast": {
+            "first_sentence": "Vast or VAST may refer to:\n\nVast (novel), a 1998 science fiction novel by Linda Nagata\nVast (2011 film), a Dutch film, winner of the 2011 Golden Calf for Best Television Drama\nVast Broadband, an American cable and internet company\nVast Studios, a Canadian video game developer\nFernand Vast (1886 - 1968), French cyclist\nVast (company), an American aerospace company\nFC Vast Mykolaiv, Ukrainian football team from the city of Mykolaiv..",
+            "category": "Vast"
+        },
+        "Kinsella": {
+            "first_sentence": "Kinsella is a surname of Irish Gaelic origin, developed from the original form Cinnsealach, meaning \"proud\".",
+            "category": "Kinsella"
+        },
+        "Nora h Ki nse lla Eileen Nora h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Father O": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Heaven": {
+            "first_sentence": "Heaven, or the Heavens, is a common religious cosmological or transcendent supernatural place where beings such as deities, angels, souls, saints, or venerated ancestors are said to originate, be enthroned, or reside.",
+            "category": "Heaven"
+        },
+        "Slieve Ardgreine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Pather Doran": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Kilfintragh": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Hugh ey Brian Donnell": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Christy": {
+            "first_sentence": "Christy may refer to:.",
+            "category": "Christy"
+        },
+        "Mu rta gh": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Larry M ‘ Far lane": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Larry Eileen S lie ve A rd g re ine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Larry M ‘ Far lane Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Letterglas": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Ah": {
+            "first_sentence": "AH and variants may refer to:\n\nAh!, an exclamation\nAH (Anno Hegirae), Latin for Islamic \"in the year of the Hijra\" similar to the Latin for the Christian year Anno Domini.",
+            "category": "AH"
+        },
+        "C lon mor agh Nick": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Shan ahan States": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Andy Goligher": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Norah": {
+            "first_sentence": "Nora, NORA, or Norah may refer to:\n\nNora (name), a feminine given name.",
+            "category": "Nora"
+        },
+        "Full": {
+            "first_sentence": "Full may refer to:\n\nPeople with the surname Full, including:\nMr.",
+            "category": "Full"
+        },
+        "Denismore": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Foyles": {
+            "first_sentence": "Foyles, a trading name of Waterstones Booksellers Limited  (formerly W & G Foyle Ltd.), is a bookseller with a chain of seven stores in England.",
+            "category": "Foyles"
+        },
+        "So rra": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Glendoula": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Gothic": {
+            "first_sentence": "Gothic or Gothics may refer to:.",
+            "category": "Gothic"
+        },
+        "Bright Eyes Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Big House": {
+            "first_sentence": "The Big House may refer to:.",
+            "category": "Big"
+        },
+        "Miss Eileen Fitzmaurice": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "England": {
+            "first_sentence": "England is a country that is part of the United Kingdom.",
+            "category": "England"
+        },
+        "Kat ty": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Donnellys": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Mrs Dunlop": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Round": {
+            "first_sentence": "Round or rounds may refer to:.",
+            "category": "Round"
+        },
+        "Paddy": {
+            "first_sentence": "Paddy may refer to:.",
+            "category": "Paddy"
+        },
+        "Norah O": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Suppose": {
+            "first_sentence": "Supposition theory was a branch of medieval logic that was probably aimed at giving accounts of issues similar to modern accounts of reference, plurality, tense, and modality, within an Aristotelian context.",
+            "category": "Supposition"
+        },
+        "S lie ve A rd g re ine Pierce Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Jews": {
+            "first_sentence": "Jews (Hebrew: יְהוּדִים‎, ISO 259-2: Yehudim, Israeli pronunciation: [jehuˈdim]), or the Jewish people, are an ethnoreligious group and nation originating from the Israelites of ancient Israel and Judah and traditionally adhering to Judaism.",
+            "category": "Jews"
+        },
+        "G lit tering Ho ard Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "KEYS OF": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Sundays": {
+            "first_sentence": "The Sundays were an English alternative rock band, formed in Bristol.",
+            "category": "Sundays"
+        },
+        "Eileen Pierce Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Dan Donnell y Christy Shan ahan Mu rta gh Reilly E ily The Lord": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Reilly": {
+            "first_sentence": "Reilly may refer to:.",
+            "category": "Thing"
+        },
+        "The Church Pratt ler": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Larry Big House": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Fate": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "E ily Timothy Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nora h Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Miss Eily": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Sir John": {
+            "first_sentence": "Kwadwo Owusu Afriyie (popularly known as Sir John) (1957 – 1 July 2020) was a Ghanaian lawyer and politician.",
+            "category": "Kwadwo"
+        },
+        "Eileen Larry Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nature": {
+            "first_sentence": "Nature is an inherent character or constitution, particularly of the ecosphere or the universe as a whole.",
+            "category": "Nature"
+        },
+        "Pierce W il mot Glen do ula House": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Christy Christy Willy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nora h O ’ Neil Ki nse lla Doc ther Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Master Pierce Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Andy Go gh er Kerry Eileen Pierce Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Gerald ine Pro sper o Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Letter g las": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Con Furlong": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Kerry": {
+            "first_sentence": "Kerry or Kerri may refer to:\n\nKerry (name), a given name and surname of Gaelic origin (including a list of people with the name)\nJohn Forbes Kerry, 2004 United States presidential candidate, former Secretary of State, senator from Massachusetts.",
+            "category": "Kerry"
+        },
+        "G lit tering Ho ard": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Quality": {
+            "first_sentence": "Quality may refer to:.",
+            "category": "Quality"
+        },
+        "Barnard": {
+            "first_sentence": "Barnard is a surname of Old English origin, derived from the Anglo-Saxon given name \"Beornheard\".",
+            "category": "Barnard"
+        },
+        "Du n lop G ab bet t Larry Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Smith": {
+            "first_sentence": "Smith may refer to:.",
+            "category": "Smith"
+        },
+        "THE": {
+            "first_sentence": "The is the definite article in English.\nThe, or THE, may also refer to:\n\nṬhē, a letter of the Arabic alphabet\nThe (Cyrillic), a Cyrillic letter used in the Bashkir and Chuvash languages\nThe (imprint), an imprint of the German VDM Publishing\nThe (surname), alternative spelling of the Chinese surname Zheng commonly used in Indonesia\nThe The, a British music group\nThe..., an EP by JYJ\n\"The\", episode 22 of season 2 in the List of Aqua Teen Hunger Force episodes\n\"The\", an official brand and informal name of The Ohio State University\nTHE, the IATA code for Teresina Airport in the state of Piauí, Brazil\nTHE, the MTR code for Tin Heng stop, a light rail stop in Hong Kong, China\nTHE, the National Rail code for Theale railway station in the county of Berkshire, UK\n\"T.H.E.",
+            "category": "article"
+        },
+        "Blake Father O Connor Den ro che Mad den Joe Han lon": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Hidden": {
+            "first_sentence": "Hidden or The Hidden may refer to:.",
+            "category": "Hidden"
+        },
+        "Denis more Alfred Ten ny son": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Aunt Geraldine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Pierce S lie ve A rd g re ine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Tom Roe Eileen Fi tz ma uri ce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Fi tz ma uri ce Sir Gerald": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Widow Barry": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Reilly John O ’ Ma hon y": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Clonmoragh": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Murtagh Reilly": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Norah Kinsella": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Clonmorragh": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Don": {
+            "first_sentence": "Don, don or DON and variants may refer to:.",
+            "category": "Don"
+        },
+        "Timothy Gabbett": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Fitzmaurice": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Jim": {
+            "first_sentence": "Jim or JIM may refer to:.",
+            "category": "Jim"
+        },
+        "Glen do ula Pierce W il mot": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Glittering Hoard": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Master Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Timothy": {
+            "first_sentence": "Timothy is a masculine name.",
+            "category": "Timothy"
+        },
+        "Larry M": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Fitzmaurice": {
+            "first_sentence": "Fitzmaurice is a Hiberno-Norman,  Cambro-Norman, Anglo-Norman surname.",
+            "category": "Fitzmaurice"
+        },
+        "Prospero": {
+            "first_sentence": "Prospero ( PROS-pər-o) is a fictional character and the protagonist of William Shakespeare's The Tempest..",
+            "category": "Prospero"
+        },
+        "Stone": {
+            "first_sentence": "In geology, rock (or stone) is any naturally occurring solid mass or aggregate of minerals or mineraloid matter.",
+            "category": "geology"
+        },
+        "Glen do ula S lie ver ossa n": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Serious": {
+            "first_sentence": "Serious may refer to:\n\nSeriousness, an attitude of gravity, solemnity, persistence, or earnestness.",
+            "category": "Seriousness"
+        },
+        "Eileen Fi tz ma uri ce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Ki lf int rag h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Dublin Mu rta gh Reilly": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Mu rth er Larry": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "E ily": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Hi": {
+            "first_sentence": "HI or Hi may refer to:.",
+            "category": "HI"
+        },
+        "Mu": {
+            "first_sentence": "MU, Mu or μ may refer to:.",
+            "category": "MU"
+        },
+        "Doesn": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Denis Madden": {
+            "first_sentence": "Denis Madden (born 1948), Garda Síochána 17523D, is an Irish recipient of the Scott Medal..",
+            "category": "Denis"
+        },
+        "S lie ve A rd g re ine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Christy Shanahan": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "S lie ve Cry an": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "April": {
+            "first_sentence": "April is the fourth month of the year in the Gregorian and Julian calendars.",
+            "category": "April"
+        },
+        "Maddens": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Home": {
+            "first_sentence": "A home, or domicile, is a space used as a permanent or semi-permanent residence for one or more human occupants, and sometimes various companion animals.",
+            "category": "home"
+        },
+        "Gerald ine Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Larry Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nora h Miss Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "G ab bet t": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Gerald ine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Timothy Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Crazy": {
+            "first_sentence": "Insanity, madness, lunacy, and craziness are behaviors caused by certain abnormal mental or behavioral patterns.",
+            "category": "Insanity"
+        },
+        "Widow Shanahan": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Widow Flynn": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Pierce": {
+            "first_sentence": "Pierce may refer to:.",
+            "category": "Pierce"
+        },
+        "Anybody": {
+            "first_sentence": "An indefinite pronoun is a pronoun which does not have a specific, familiar referent.",
+            "category": "pronoun"
+        },
+        "Eileen Gerald Jack Mick Gerald": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Glen do ula": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Jack": {
+            "first_sentence": "Jack may refer to:.",
+            "category": "Jack"
+        },
+        "Geraldine": {
+            "first_sentence": "Geraldine may refer to:.",
+            "category": "Geraldine"
+        },
+        "Och": {
+            "first_sentence": "Och may refer to:\n\nOch (spirit)\nThe ISO 639-3 language code for Old Chinese\n6-oxocamphor hydrolase, an enzyme\nOch, alternative spelling of Uch, a city in Bahawalpur District, Pakistan\nJohn R.",
+            "category": "Och"
+        },
+        "Slieverossan": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Pierce Wilmot": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Farther": {
+            "first_sentence": "Further or furthur, alternatively farther, may refer to:\n\nFurthur (bus), the Merry Pranksters' psychedelic bus\nFurther (band), a 1990s American indie rock band\nFurthur (band), a band formed in 2009 by Bob Weir and Phil Lesh\nFurther (The Chemical Brothers album), 2010\nFurther (Flying Saucer Attack album), 1995\nFurther (Geneva album), 1997, and a song from the album\nFurther (Richard Hawley album), 2019\nFurther (Solace album), 2000\nFurther (Outasight album), 2009\n\"Further\" (VNV Nation song), a song by VNV Nation\n\"Further\", a song by Longview from the album Mercury, 2003\nFurther Triennial, an announced contemporary art triennial focusing on Northern California artists, debuting in 2027.",
+            "category": "Furthur"
+        },
+        "Master Pierce Larry M ‘ Far lane Path er Dora n Timothy Path er Path er Timothy Path er Timothy Drum lough Castle Path er Master Pierce Timothy": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Breakfast": {
+            "first_sentence": "Breakfast is the first meal of the day usually eaten in the morning.",
+            "category": "Breakfast"
+        },
+        "Dan Heron": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Fi tz ma uri ce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Barney Foyle": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Churchyard Prattler": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Slieve Cryan": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "T Nora h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nick": {
+            "first_sentence": "Nick may refer to:.",
+            "category": "Nick"
+        },
+        "Drumlough": {
+            "first_sentence": "Drumlough may refer to:\n\nDrumlough, Hillsborough\nDrumlough, Rathfriland.",
+            "category": "Drumlough"
+        },
+        "Lord": {
+            "first_sentence": "Lord is an appellation for a person or deity who has authority, control, or power over others, acting as a master, chief, or ruler.",
+            "category": "Lord"
+        },
+        "Eileen Gerald ine": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Dan Hero n Dan": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "G re cian": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nobody": {
+            "first_sentence": "Nobody most often refers to:\n\nNobody, an indefinite pronoun\nNobody may also refer to:.",
+            "category": "Nobody"
+        },
+        "Eileen Pierce Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Ay": {
+            "first_sentence": "Ay, AY or variants, may refer to:.",
+            "category": "Ay"
+        },
+        "Eileen Glen do ula Letter g las Drum lough Castle At Home Eileen Timothy G ab bet t": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Aunt Gerald ine Nora h Ki nse lla Timothy Glen do ula Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "God": {
+            "first_sentence": "In monotheistic belief systems, God is usually viewed as the supreme being, creator, and principal object of faith.",
+            "category": "belief"
+        },
+        "Drumlough Castle": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Dan": {
+            "first_sentence": "Dan or DAN may refer to:.",
+            "category": "Dan"
+        },
+        "Wouldn": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Christy Martin": {
+            "first_sentence": "Christine Renea Salters (previously Martin; born June 12, 1968), nicknamed \"The Coal Miner's Daughter\", is an American former professional boxer, boxing analyst and motivational speaker.",
+            "category": "Christine"
+        },
+        "Nora h Con Fu rl ong Smith C lon mor agh": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Felix O ’ Rio rda n C lon mor rag h Ki lf int rag h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Drum lough Glen do ula": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Troth": {
+            "first_sentence": "Troth may refer to:\n\nAn alternate form of truth, especially in the medieval sense\nTroth (surname)\nTroth Yeddha', a landform in the Fairbanks North Star Borough, Alaska\nThe Troth, an American Asatru organization\nTroth's Fortune, a historic home in Easton, Maryland, United States.",
+            "category": "form"
+        },
+        "Whativer": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Father O Connor God God Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Denroche": {
+            "first_sentence": "Charles Denroche (17 December 1921 – 14 August 2004) was an Irish sprinter.",
+            "category": "Charles"
+        },
+        "Mu rta gh C ru isk een Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Less": {
+            "first_sentence": "Less or LESS may refer to:.",
+            "category": "LESS"
+        },
+        "Wantin": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Aunt Gerald": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Barry Widow Shan ahan rat Eileen Barry": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Barnards": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Tennyson": {
+            "first_sentence": "Alfred Tennyson, 1st Baron Tennyson  (; 6 August 1809 – 6 October 1892) was an English poet.",
+            "category": "Alfred"
+        },
+        "Docther": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Denis Mad den Widow Flynn": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Barney F oy le F oy les C lon mor agh Nick of Time": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Eileen Widow Shan ahan": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Letter g las Larry": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Larry Timothy Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "He Jim": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Eileen Glen do ula Quality": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Lord Chancellor": {
+            "first_sentence": "The Lord Chancellor, formally titled Lord High Chancellor of Great Britain, is a senior minister of the Crown within the Government of the United Kingdom.",
+            "category": "Lord"
+        },
+        "Pierce Pierce": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Miss Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Paradise": {
+            "first_sentence": "In religion and folklore, paradise is a place of everlasting happiness, delight, and bliss.",
+            "category": "religion"
+        },
+        "Pather": {
+            "first_sentence": "Pather is a suburb of Wishaw, Scotland and was initially built as a council estate.",
+            "category": "Pather"
+        },
+        "Savoury": {
+            "first_sentence": "Savory or Savoury may refer to:.",
+            "category": "Savory"
+        },
+        "Pierce Eileen": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Murtagh": {
+            "first_sentence": "Murtagh (Irish: Ó Muircheartaigh) is an Irish surname.",
+            "category": "Murtagh"
+        },
+        "Master Jack": {
+            "first_sentence": "\"Master Jack\" is a song written by David Marks and first recorded by Four Jacks and a Jill.",
+            "category": "Master"
+        },
+        "Sir Gerald": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Nora h": {
+            "first_sentence": "No Wikipedia entry found.",
+            "category": "Thing"
+        },
+        "Felix": {
+            "first_sentence": "Felix may refer to: \n\nFelix (name), people and fictional characters with the name.",
+            "category": "Felix"
+        }
+    }
+}
